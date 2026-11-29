@@ -1971,6 +1971,7 @@ goral24.pl##a[href="https://midsport.pl/"]
 cenyrolnicze.pl##a[href="https://mkwpracownia.pl"]
 staleo.pl##a[href="https://mocap.com.pl/"]
 pfmrc.eu##a[href="https://modele24.pl/"]
+pultusk24.pl##a[href="https://mrowkapultusk.pl/"]
 rallypl.com##a[href="https://ms.media.pl"]
 gostynin24.pl##a[href="https://msmgostynin.pl/"]
 gazetazabrze.pl##a[href="https://natvisor.com/pl/"]
@@ -2605,4 +2606,3 @@ wirtualnemedia.pl#?#.wp-bg-layer > .wp-bg-layer-inner > div > div > a > div
 wirtualnemedia.pl#?#div:-abp-has(> a[href^="https://adinfo.wp.pl/"][target="_blank"] > img)
 wp.pl#?#.grid-item:-abp-has(span:-abp-contains(REKLAMA))
 wp.pl#?#IMG:-abp-properties(position: relative;)
-pultusk24.pl##a[href="https://mrowkapultusk.pl/"]
