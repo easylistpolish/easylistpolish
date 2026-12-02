@@ -1992,6 +1992,7 @@ elektroda.pl##a[href="https://oxomi.com/p/3000391/catalog/10108420"]
 bobrzanie.pl##a[href="https://paintedbird.pl"]
 speedwaynews.pl##a[href="https://pamiatki-kibica.pl/?kalendarze-zuzlowe,57"]
 gotujzmaka.blogspot.com##a[href="https://partnerzy.ceneo.pl/Account/Register?referrer=13904"]
+pultusk24.pl##a[href="https://polbram.eu/"]
 ecoportal.com.pl##a[href="https://pollyart.pl/"]
 angolia.co.uk##a[href="https://polonia24.co.uk/londyn/uslugi/zdrowie-medycyna/weterynarz/polski-weterynarz-londyn-mobilny-gabinet-weterynaryjny_i77092"]
 staleo.pl##a[href="https://polsver.pl/?utm_source=staleo_media&utm_medium=banner&utm_campaign=banner_display"]
@@ -2607,4 +2608,3 @@ wirtualnemedia.pl#?#.wp-bg-layer > .wp-bg-layer-inner > div > div > a > div
 wirtualnemedia.pl#?#div:-abp-has(> a[href^="https://adinfo.wp.pl/"][target="_blank"] > img)
 wp.pl#?#.grid-item:-abp-has(span:-abp-contains(REKLAMA))
 wp.pl#?#IMG:-abp-properties(position: relative;)
-pultusk24.pl##a[href="https://polbram.eu/"]
