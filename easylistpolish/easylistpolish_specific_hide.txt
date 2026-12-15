@@ -1291,6 +1291,7 @@ goryiludzie.pl##.rad
 futbolnews.pl,zzapolowy.com##.ranking
 money.pl##.ranks-reports
 tvpolice.com.pl##.rbox
+empik.com##.react-box-container:has(.productsList__product a[href*="sponsored=true"])
 poprostupycha.com.pl##.recipe-ads
 naszekielce.com##.region-banner
 axn.pl##.region-header-ad-space
