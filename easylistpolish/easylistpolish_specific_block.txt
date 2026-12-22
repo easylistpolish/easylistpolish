@@ -582,6 +582,7 @@ src="https://podhaleregion.pl/wp-content/uploads/2025/01/BANER-3-PODHALE-REGION-
 ||pultusk24.pl/static/files/inline_images/118/inline__1_8524.png
 ||pultusk24.pl/static/files/inline_images/118/inline__1_8687.png
 ||pultusk24.pl/static/files/inline_images/118/inline__1_9228.png
+||radio5.com.pl/wp-content/uploads/2026/01/Olecko-elektronarzedzia-2-1200x628-1.png
 ||radio5.com.pl/wp-content/uploads/2026/01/Radio5_938x200px_25_lat_doswiadczeia_178x154_SEJNY-kopia.jpg
 ||radio5.com.pl/wp-content/uploads/2026/01/radio_5-1.jpg
 ||radio5.com.pl/wp-content/uploads/2026/07/MG-HEV-Radio5.jpg
@@ -647,4 +648,3 @@ src="https://podhaleregion.pl/wp-content/uploads/2025/01/BANER-3-PODHALE-REGION-
 ||ziemialimanowska.pl^*.hutekprojekty.
 ||zyciezamoscia.pl^*^niewygodne2.
 ||zyciezamoscia.pl^*^niezalezna.
-||radio5.com.pl/wp-content/uploads/2026/01/Olecko-elektronarzedzia-2-1200x628-1.png
