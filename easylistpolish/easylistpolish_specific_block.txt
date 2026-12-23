@@ -585,6 +585,7 @@ src="https://podhaleregion.pl/wp-content/uploads/2025/01/BANER-3-PODHALE-REGION-
 ||radio5.com.pl/wp-content/uploads/2026/01/Olecko-elektronarzedzia-2-1200x628-1.png
 ||radio5.com.pl/wp-content/uploads/2026/01/Radio5_938x200px_25_lat_doswiadczeia_178x154_SEJNY-kopia.jpg
 ||radio5.com.pl/wp-content/uploads/2026/01/radio_5-1.jpg
+||radio5.com.pl/wp-content/uploads/2026/02/JMPRENT.jpg
 ||radio5.com.pl/wp-content/uploads/2026/07/MG-HEV-Radio5.jpg
 ||radio5.com.pl/wp-content/uploads/2026/08/baner.jpg
 ||radiosudety24.pl^*^sad^$image
@@ -648,4 +649,3 @@ src="https://podhaleregion.pl/wp-content/uploads/2025/01/BANER-3-PODHALE-REGION-
 ||ziemialimanowska.pl^*.hutekprojekty.
 ||zyciezamoscia.pl^*^niewygodne2.
 ||zyciezamoscia.pl^*^niezalezna.
-||radio5.com.pl/wp-content/uploads/2026/02/JMPRENT.jpg
