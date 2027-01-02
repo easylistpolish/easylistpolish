@@ -593,6 +593,7 @@ src="https://podhaleregion.pl/wp-content/uploads/2025/01/BANER-3-PODHALE-REGION-
 ||radio5.com.pl/wp-content/uploads/2026/06/kino_wajda_256x130.gif
 ||radio5.com.pl/wp-content/uploads/2026/07/MG-HEV-Radio5.jpg
 ||radio5.com.pl/wp-content/uploads/2026/08/baner.jpg
+||radio7.pl/wp-content/uploads/2026/07/Konkurs-750x100-1.jpg
 ||radiosudety24.pl^*^sad^$image
 ||redefineadpl.hit.gemius.pl^$domain=polsatnews.pl|polsatsport.pl
 ||rehabilitacyjne.pl^*_maxim.
@@ -654,4 +655,3 @@ src="https://podhaleregion.pl/wp-content/uploads/2025/01/BANER-3-PODHALE-REGION-
 ||ziemialimanowska.pl^*.hutekprojekty.
 ||zyciezamoscia.pl^*^niewygodne2.
 ||zyciezamoscia.pl^*^niezalezna.
-||radio7.pl/wp-content/uploads/2026/07/Konkurs-750x100-1.jpg
